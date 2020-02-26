@@ -4,7 +4,7 @@ This guide will walk you through installing and configuring sextant, and setting
 
 ## Installation
 
-* Download [Voice Attack](https://www.voiceattack.com)
+* Download [VoiceAttack](https://www.voiceattack.com)
 
 ### If you have the paid version of Voice Attack (easy)
 
