@@ -4,6 +4,8 @@ _If you need to manually set up Sextant commands, please see the wiki page on [s
 
 Note that in addition to commands you issue via VoiceAttack, Sextant also responds to events in game, such as a scan completing or jumping into a new system, as well as a few other hidden surprises.
 
+**Note: Surface scanning is optional. Once you've FSS scanned all of the high-value planets in the system, you may continue without surface scanning.**
+
 ## Planning your expedition
 
 ### `take_a_detour`
@@ -31,7 +33,11 @@ Permanently delete all route data, use with caution.
 
 ### `find_next_system` 
 
-Sextant will acknowledge the command via text-to-speech, open the galaxy map, enter the next system that you need to scan and search for it. The galaxy sub navigation menu for creating a route to the system will be open, but you will need to manually select it to create the route. If you've completed a detour, this command will finish with your original destination.
+Open the galaxy map, enter the next system that you need to scan and search for it. The galaxy sub navigation menu for creating a route to the system will be open, but you will need to manually select it to create the route. 
+
+**Note: surface scanning is optional. Once you've discovered all of the high-value planets in the system, `find_next_system` will point to the next system in the expedition.**
+
+If you've completed a detour, this command will finish with your original destination.
 
 ### `next_scan`
 
@@ -45,7 +51,7 @@ Sextant will respond listing all planets in the current system still need to be 
 
 ### `expedition_progress`
 
-Sextant will respond with a breakdown of the expedition, how long it has been in progress, the number of planets/systems that have been scanned, and the number remaining as well as a progress percentage.
+Sextant will respond with a breakdown of the expedition: how long it has been in progress, the number of systems remaining, your percentage completed, and how much you've made. 
 
 ### `get_next_system` 
 
