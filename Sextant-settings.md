@@ -1,5 +1,3 @@
-## Sextant 2.0 settings
-
 ### JournalDirectoryOverride
 Default: ""
 
