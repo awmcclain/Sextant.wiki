@@ -7,7 +7,7 @@ You need to include the commands from the Sextant profile in order to use them a
 ![Sextant](https://github.com/awmcclain/Sextant/raw/master/Documentation/Images/hcs-2.jpg)
 1. Click the "..." button under "Include commands from other profiles"
 ![Sextant](https://github.com/awmcclain/Sextant/raw/master/Documentation/Images/hcs-3.jpg)
-1. Click the + button
+1. Click the "+" button on the right-hand side
 ![Sextant](https://github.com/awmcclain/Sextant/raw/master/Documentation/Images/hcs-4.jpg)
 1. Select "Sextant" from the dropdown list.
 ![Sextant](https://github.com/awmcclain/Sextant/raw/master/Documentation/Images/hcs-5.jpg)
