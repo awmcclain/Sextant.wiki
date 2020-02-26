@@ -67,7 +67,7 @@ Tells Sextant to mark the current system as scanned (even though it might not be
 
 Tells Sextant to mark the current system as needing surface scans. For example, if for some reason sextant thinks a system does not need any surface scans, but you do (eg: due to death).
 
-### Other commands
+## Other commands
 
 ### `hello`
 
