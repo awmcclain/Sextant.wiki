@@ -18,7 +18,7 @@ _Note: If you've installed Voice Attack from steam, your full path will be `C:\P
 ### If you have the trial version of Voice Attack (harder)
 
 * Install [.NET 4.6.1](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net461-web-installer) if you don't already have it installed
-* Download the [latest release](https://github.com/awmcclain/Sextant/releases) of Sextant
+* Download the [latest .zip release](https://github.com/awmcclain/Sextant/releases) of Sextant
 * Extract the entire zip file into a folder named `Sextant` in the Apps directory of Voice Attack, the full path should be `C:\Program Files (x86)\VoiceAttack\Apps\Sextant` (or `C:\Program Files (x86)\Steam\steamapps\common\VoiceAttack\Apps\Sextant` if you've installed VoiceAttack from steam)
 * You'll need to manually create Voice Attack commands that map to the Sextant plan. See [Setting up Sextant Commands from Voice Attack](https://github.com/awmcclain/Sextant/wiki/Setting-up-Sextant-Commands-from-VoiceAttack)
 
