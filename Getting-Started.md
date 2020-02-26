@@ -69,7 +69,7 @@ The default keybinds are as follows:
 
 With the Sextant zip file extracted to the VoiceAttack plugin directory, and the settings file updated, you are now ready to run Sextant. 
 
-* Once you have started you should hear one of the customizable startup lines, such as "Sextant Initialized" and see `Plugin 'Sextant v1.0.0' initialized` in voice attack.
+* Once you have started you should hear one of the customizable startup lines, such as "Sextant Initialized" and see `Plugin 'Sextant v2.0' initialized` in voice attack.
 
 If you do not hear the voice line or see the initialization text in VoiceAttack, it means VoiceAttack has not been able to load Sextant. Check that you have extracted the files to the correct folder, and run VoiceAttack as administrator.
 
