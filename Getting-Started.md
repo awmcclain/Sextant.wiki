@@ -4,10 +4,21 @@ This guide will walk you through installing and configuring sextant, and setting
 
 ## Installation
 
+* Download [Voice Attack](https://www.voiceattack.com)
+
+### If you have the paid version of Voice Attack (easy)
+
+* Install [.NET 4.6.1](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net461-web-installer) if you don't already have it installed
+* Download the [Voice Attack Package (.vax)](https://github.com/awmcclain/Sextant/releases) for Sextant
+* Place the `Sextant.Vax` inside the Voice Attack Import folder, the full path should be `C:\Program Files (x86)\VoiceAttack\Apps\Import` (or `C:\Program Files (x86)\Steam\steamapps\common\VoiceAttack\Apps\Import` if you've installed VoiceAttack from steam)
+* Launch Voice Attack -- it will automatically import the Sextant Profile.
+
+### If you have the trial version of Voice Attack (harder)
+
 * Install [.NET 4.6.1](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net461-web-installer) if you don't already have it installed
 * Download the [latest release](https://github.com/awmcclain/Sextant/releases) of Sextant
 * Extract the entire zip file into a folder named `Sextant` in the Apps directory of Voice Attack, the full path should be `C:\Program Files (x86)\VoiceAttack\Apps\Sextant` (or `C:\Program Files (x86)\Steam\steamapps\common\VoiceAttack\Apps\Sextant` if you've installed VoiceAttack from steam)
-* Import the 
+* You'll need to manually create Voice Attack commands that map to the Sextant plan. See [Setting up Sextant Commands from Voice Attack](https://github.com/awmcclain/Sextant/wiki/Setting-up-Sextant-Commands-from-VoiceAttack)
 
 ## Configuration
 
@@ -48,7 +59,7 @@ The default keybinds are as follows:
 * Next UI Panel   - ]
 * UI Select       - Spacebar
 
-[List of Sextant Settings]
+[List of Sextant Settings](https://github.com/awmcclain/Sextant/wiki/Sextant-settings)
 
 ## Running Sextant
 
@@ -66,7 +77,9 @@ If you do not hear the voice line, it means that the `JournalDirectory` setting 
 
 ## Importing an expedition from Road to Riches
 
-Sextant 2.0 will automatically prompt you in-game when it detects that you're taking a long journey. If you want to manually import an expedition, you can follow these steps:
+Sextant 2.0 will automatically prompt you in-game when it detects that you're taking a long journey -- simply target a system that you want to travel to and say "Take a detour".
+
+If you want to manually import an expedition, you can follow these steps:
 
 * Make sure you have VoiceAttack running with Sextant correctly initialized
 * Plot a route using the [Road to Riches web tool](http://edtools.ddns.net/expl.php), **make sure to check** `Results in plain text`

@@ -1,4 +1,4 @@
-If you want to manually set up Sextant commands, please see the wiki page on [setting up sextant commands](https://github.com/awmcclain/Sextant/wiki/Setting-up-Sextant-Commands-from-VoiceAttack)
+_If you need to manually set up Sextant commands, please see the wiki page on [setting up sextant commands](https://github.com/awmcclain/Sextant/wiki/Setting-up-Sextant-Commands-from-VoiceAttack)_
 
 ## Currently supported commands
 
