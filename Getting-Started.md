@@ -9,7 +9,7 @@ This guide will walk you through installing and configuring sextant, and setting
 ### If you have the paid version of Voice Attack (easy)
 
 * Install [.NET 4.6.1](https://dotnet.microsoft.com/download/dotnet-framework/thank-you/net461-web-installer) if you don't already have it installed
-* Download the [Sextant.vax](https://github.com/awmcclain/Sextant/releases) from the latest release
+* Download [Sextant.vax](https://github.com/awmcclain/Sextant/releases) from the latest release
 * Place `Sextant.vax` inside the Voice Attack Import folder, the full path should be `C:\Program Files (x86)\VoiceAttack\Apps\Import` 
 * Launch Voice Attack -- it will automatically import the Sextant Profile.
 
