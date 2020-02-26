@@ -1,4 +1,4 @@
-_For a list of commands supported by Sextant, please see the [Sextant Command Glossary](https://github.com/Stickymaddness/Sextant/wiki/Sextant-command-glossary)_
+_For a list of commands supported by Sextant, please see the [Sextant Command Glossary](https://github.com/awmcclain/Sextant/wiki/Sextant-command-glossary)_
 
 Create Sextant commands in VoiceAttack as follows:
 
